@@ -1,0 +1,69 @@
+{
+  "model": "OpenGVLab/InternVL3_5-4B-HF",
+  "n_samples": 64,
+  "baseline_metrics": {
+    "BLEU-1": 0.083,
+    "BLEU-4": 0.0016,
+    "METEOR": 0.1245,
+    "ROUGE-L": 0.1226,
+    "n_samples": 64
+  },
+  "attribute_metrics": {
+    "scalar": {
+      "stories": {
+        "accuracy": 0.7778,
+        "n_valid": 18,
+        "skipped": 46
+      },
+      "era": {
+        "accuracy": 0.4167,
+        "n_valid": 60,
+        "skipped": 4
+      },
+      "condition": {
+        "accuracy": 0.3043,
+        "n_valid": 23,
+        "skipped": 41
+      }
+    },
+    "list": {
+      "material": {
+        "precision": 0.5625,
+        "recall": 0.75,
+        "f1": 0.625,
+        "n_valid": 8,
+        "skipped": 56
+      },
+      "style": {
+        "precision": 0.25,
+        "recall": 0.3125,
+        "f1": 0.2708,
+        "n_valid": 16,
+        "skipped": 48
+      }
+    },
+    "macro_avg": 0.4789,
+    "coverage": {
+      "stories": {
+        "reference_pct": 28.1,
+        "generated_pct": 100.0
+      },
+      "era": {
+        "reference_pct": 93.8,
+        "generated_pct": 96.9
+      },
+      "condition": {
+        "reference_pct": 35.9,
+        "generated_pct": 98.4
+      },
+      "material": {
+        "reference_pct": 12.5,
+        "generated_pct": 96.9
+      },
+      "style": {
+        "reference_pct": 25.0,
+        "generated_pct": 82.8
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "n_samples": 64,
+  "baseline_metrics": {
+    "BLEU-1": 0.0786,
+    "BLEU-4": 0.0008,
+    "METEOR": 0.1161,
+    "ROUGE-L": 0.11,
+    "n_samples": 64
+  },
+  "attribute_metrics": {
+    "scalar": {
+      "stories": {
+        "accuracy": 0.5882,
+        "n_valid": 17,
+        "skipped": 47
+      },
+      "era": {
+        "accuracy": 0.25,
+        "n_valid": 60,
+        "skipped": 4
+      },
+      "condition": {
+        "accuracy": 0.2273,
+        "n_valid": 22,
+        "skipped": 42
+      }
+    },
+    "list": {
+      "material": {
+        "precision": 0.619,
+        "recall": 1.0,
+        "f1": 0.7381,
+        "n_valid": 7,
+        "skipped": 57
+      },
+      "style": {
+        "precision": 0.05,
+        "recall": 0.05,
+        "f1": 0.05,
+        "n_valid": 20,
+        "skipped": 44
+      }
+    },
+    "macro_avg": 0.3707,
+    "coverage": {
+      "stories": {
+        "reference_pct": 26.6,
+        "generated_pct": 100.0
+      },
+      "era": {
+        "reference_pct": 93.8,
+        "generated_pct": 64.1
+      },
+      "condition": {
+        "reference_pct": 34.4,
+        "generated_pct": 98.4
+      },
+      "material": {
+        "reference_pct": 10.9,
+        "generated_pct": 100.0
+      },
+      "style": {
+        "reference_pct": 31.2,
+        "generated_pct": 50.0
+      }
+    }
+  }
+}

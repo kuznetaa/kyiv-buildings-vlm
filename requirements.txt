@@ -1,0 +1,21 @@
+torch
+transformers>=4.57   # Qwen3-VL support
+accelerate
+peft
+bitsandbytes
+qwen-vl-utils
+datasets
+huggingface_hub
+einops
+timm
+pillow
+requests
+numpy
+pandas
+openpyxl
+matplotlib
+tqdm
+nltk
+rouge-score
+bert-score
+groq

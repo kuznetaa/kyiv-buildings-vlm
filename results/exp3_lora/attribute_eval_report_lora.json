@@ -1,0 +1,73 @@
+{
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "adapter": "/content/drive/MyDrive/qwen_lora_run3copy_checkpoints/checkpoint-226",
+  "n_samples": 64,
+  "baseline_metrics": {
+    "bleu_1": 0.017881944444444443,
+    "bleu_4": 0.0,
+    "meteor": 0.022901760855017442,
+    "rouge_l": 0.032970855068511024,
+    "n_samples": 64,
+    "n_skipped": 0
+  },
+  "attribute_metrics": {
+    "list_attrs": {
+      "building_type": {
+        "precision": 0.2909,
+        "recall": 0.5152,
+        "f1": 0.3648,
+        "n_valid": 55,
+        "skipped": 9
+      },
+      "surface_material": {
+        "precision": 0.3889,
+        "recall": 0.7778,
+        "f1": 0.5185,
+        "n_valid": 9,
+        "skipped": 55
+      },
+      "construction_material": {
+        "precision": 0.4375,
+        "recall": 0.875,
+        "f1": 0.5833,
+        "n_valid": 8,
+        "skipped": 56
+      }
+    },
+    "scalar_attrs": {
+      "building_age": {
+        "accuracy_tolerance_10yr": 0.3167,
+        "n_valid": 60,
+        "skipped": 4
+      },
+      "floors": {
+        "accuracy_exact": 0.9167,
+        "n_valid": 12,
+        "skipped": 52
+      }
+    },
+    "macro_avg": 0.54,
+    "coverage": {
+      "building_type": {
+        "reference_pct": 85.9,
+        "generated_pct": 100.0
+      },
+      "surface_material": {
+        "reference_pct": 14.1,
+        "generated_pct": 100.0
+      },
+      "construction_material": {
+        "reference_pct": 12.5,
+        "generated_pct": 100.0
+      },
+      "building_age": {
+        "reference_pct": 93.8,
+        "generated_pct": 100.0
+      },
+      "floors": {
+        "reference_pct": 18.8,
+        "generated_pct": 100.0
+      }
+    }
+  }
+}

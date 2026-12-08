@@ -1,0 +1,69 @@
+{
+  "model": "llava-hf/llava-1.5-7b-hf",
+  "n_samples": 63,
+  "baseline_metrics": {
+    "BLEU-1": 0.0878,
+    "BLEU-4": 0.0032,
+    "METEOR": 0.1167,
+    "ROUGE-L": 0.1114,
+    "n_samples": 63
+  },
+  "attribute_metrics": {
+    "scalar": {
+      "stories": {
+        "accuracy": 0.2353,
+        "n_valid": 17,
+        "skipped": 46
+      },
+      "era": {
+        "accuracy": 0.2542,
+        "n_valid": 59,
+        "skipped": 4
+      },
+      "condition": {
+        "accuracy": 0.2727,
+        "n_valid": 22,
+        "skipped": 41
+      }
+    },
+    "list": {
+      "material": {
+        "precision": 0.625,
+        "recall": 0.6875,
+        "f1": 0.6458,
+        "n_valid": 8,
+        "skipped": 55
+      },
+      "style": {
+        "precision": 0.1667,
+        "recall": 0.1667,
+        "f1": 0.1667,
+        "n_valid": 18,
+        "skipped": 45
+      }
+    },
+    "macro_avg": 0.315,
+    "coverage": {
+      "stories": {
+        "reference_pct": 27.0,
+        "generated_pct": 98.4
+      },
+      "era": {
+        "reference_pct": 93.7,
+        "generated_pct": 63.5
+      },
+      "condition": {
+        "reference_pct": 34.9,
+        "generated_pct": 81.0
+      },
+      "material": {
+        "reference_pct": 12.7,
+        "generated_pct": 88.9
+      },
+      "style": {
+        "reference_pct": 28.6,
+        "generated_pct": 52.4
+      }
+    }
+  }
+}

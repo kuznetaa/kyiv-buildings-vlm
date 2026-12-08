@@ -1,0 +1,16 @@
+# Data that isn't redistributed
+*.xlsx
+*.csv
+*.zip
+data/*.json
+!data/test_split_indices.json
+
+# Model checkpoints
+checkpoints/
+*.safetensors
+*.bin
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.env
